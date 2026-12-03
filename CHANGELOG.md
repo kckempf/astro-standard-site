@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.16](https://github.com/kckempf/astro-standard-site/compare/astro-standard-site-v1.1.15...astro-standard-site-v1.1.16) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** bump @atproto/api ([3313c6d](https://github.com/kckempf/astro-standard-site/commit/3313c6d4d0001deb406f8a582f7a8910e329d0d8))
+* **deps:** bump @atproto/api from 0.32.0 to 0.32.5 in the production-dependencies group ([153ca02](https://github.com/kckempf/astro-standard-site/commit/153ca024a6f772ba6e683289bb97d92be4f6e7d1))
+
 ## [1.1.15](https://github.com/kckempf/astro-standard-site/compare/astro-standard-site-v1.1.14...astro-standard-site-v1.1.15) (2026-11-18)
 
 
