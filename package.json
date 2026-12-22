@@ -1,6 +1,6 @@
 {
   "name": "@kckempf/astro-standard-site",
-  "version": "1.1.17",
+  "version": "1.1.18",
   "description": "Astro integration for standard.site - unified ATProto longform publishing (fork of @bryanguffey/astro-standard-site)",
   "keywords": [
     "astro",
@@ -69,7 +69,7 @@
     "prepublishOnly": "npm run build && npm test"
   },
   "dependencies": {
-    "@atproto/api": "^0.34.0",
+    "@atproto/api": "^0.33.1",
     "zod": "^4.4.3"
   },
   "devDependencies": {
